@@ -1,0 +1,1 @@
+{"temperature":{"imageIdentifierName":"virtualsensor/etri-temperature-barnv3","newImageTag":"1.0","port":8020},"humidity":{"imageIdentifierName":"virtualsensor/etri-humidity-barnv1","newImageTag":"1.0","port":8030},"nh3":{"imageIdentifierName":"virtualsensor/etri-nh3-barnv3","newImageTag":"1.0","port":8040}}
